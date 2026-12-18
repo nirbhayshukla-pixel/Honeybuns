@@ -1,3 +1,4 @@
+import React from 'react'
 import { useFrame } from '@react-three/fiber'
 import { EffectComposer, Bloom, Vignette, DepthOfField } from '@react-three/postprocessing'
 import { useRef } from 'react'
