@@ -1,3 +1,4 @@
+import React from 'react'
 // Poppies, cosmos, buds and foliage drawn from the supplied photo asset library.
 //
 // All 17 cut-outs live in ONE texture (public/garden/atlas.webp, rects in src/garden-atlas.json),
