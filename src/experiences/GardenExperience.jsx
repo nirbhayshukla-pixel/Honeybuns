@@ -11,7 +11,7 @@ export default function GardenExperience(){
    <div className="garden-launch-copy"><span>THE ORIGINAL INTERACTIVE GARDEN</span><h3>Take a little walk<br/>through the flowers.</h3><p>Wander the valley. Follow the path. Let the day turn into night.</p><button type="button" onClick={()=>setOpen(true)}>Step into her garden <span>↗</span></button></div>
    <div className="garden-launch-art" aria-hidden="true"><div className="garden-art-sun"/><div className="garden-art-hill hill-one"/><div className="garden-art-hill hill-two"/><div className="garden-art-flower flower-one">✿</div><div className="garden-art-flower flower-two">✿</div><div className="garden-art-flower flower-three">✿</div></div>
   </div>
-  {open&&<div className="real-garden-overlay"><OriginalGarden/><button className="real-garden-exit" onClick={()=>setOpen(false)} aria-label="Return to Honeybuns">← Back to Honeybuns</button></div>}
+  {open&&<div className="real-garden-overlay"><Suspense fallback={<div className="garden-loading">Gathering the flowers…</div>}><OriginalGarden/></Suspense><button className="real-garden-exit" onClick={()=>setOpen(false)} aria-label="Return to Honeybuns">← Back to Honeybuns</button></div>}
   <p className="garden-credit">Original <a href="https://github.com/Argupta99/creative-code-reels/tree/main/her-garden" target="_blank" rel="noreferrer">Her Garden by @arpita_techai</a> · Integrated with love into Honeybuns</p>
  </section>
 }
