@@ -1,5 +1,5 @@
-import React,{useState} from 'react';
-import OriginalGarden from './her-garden/App.jsx';
+import React,{useState,useEffect,lazy,Suspense} from 'react';
+const OriginalGarden=lazy(()=>import('./her-garden/App.jsx'));
 import './her-garden/styles.css';
 import './OriginalGarden.css';
 
