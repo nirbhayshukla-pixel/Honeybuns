@@ -4,7 +4,7 @@ import './her-garden/styles.css';
 import './OriginalGarden.css';
 
 export default function GardenExperience(){
- const [open,setOpen]=useState(false);
+ const [open,setOpen]=useState(false);useEffect(()=>{document.documentElement.classList.toggle('honey-garden-active',open);document.body.classList.toggle('honey-garden-active',open);return()=>{document.documentElement.classList.remove('honey-garden-active');document.body.classList.remove('honey-garden-active')}},[open]);
  return <section className="garden-experience" id="garden">
   <div className="garden-heading"><span className="eyebrow">A little place to wander</span><h2>Her <em>Garden.</em></h2><p>A whole valley of flowers, golden-hour light, butterflies, and a little magic waiting just for you.</p></div>
   <div className="original-garden-launch">
