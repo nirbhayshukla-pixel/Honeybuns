@@ -1,3 +1,4 @@
+import React from 'react'
 import { forwardRef, useMemo } from 'react'
 import { Effect } from 'postprocessing'
 import * as THREE from 'three'
