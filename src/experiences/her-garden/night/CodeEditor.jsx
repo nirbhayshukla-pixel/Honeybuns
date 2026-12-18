@@ -1,3 +1,4 @@
+import React from 'react'
 import '@fontsource/jetbrains-mono/400.css'
 import { SCENE_H } from './tod'
 
